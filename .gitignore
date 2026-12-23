@@ -1,0 +1,10 @@
+# Local session memory
+.claude-memory/
+
+# Secrets
+.env
+.env.*
+
+# OS and dependencies
+.DS_Store
+node_modules/
